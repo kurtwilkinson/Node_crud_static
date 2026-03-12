@@ -1,0 +1,5 @@
+npm init -y
+npm i express nodemon
+
+change package.json type value to module
+add dev script "dev": "nodemon src/app.js"
